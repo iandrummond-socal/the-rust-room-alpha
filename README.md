@@ -58,3 +58,7 @@ rm -rf "/Applications/The Rust Room.app"
 
 Include what you did, what you expected, what happened, and any text in the window.
 **Do not paste keys or tokens.**
+
+## License
+
+MIT. See [LICENSE](LICENSE).
