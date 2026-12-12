@@ -2,12 +2,13 @@
 
 Public download home for alpha builds of **The Rust Room**, the macOS shell for the TSaR room.
 
-Download the latest build from the [Releases](../../releases) page: `The-Rust-Room-alpha.zip`.
-Unzip it, then follow the notes below.
+Download the latest build from the [Releases](../../releases) page, choosing the file for
+your Mac: `The-Rust-Room-alpha-arm64.zip` (Apple Silicon) or `The-Rust-Room-alpha-intel.zip`
+(Intel). Unzip it, then follow the notes below.
 
 ## Requirements
 
-- An **Apple Silicon** Mac (the bundled runtime is arm64) on macOS 12 or later.
+- A Mac on macOS 12 or later, Apple Silicon or Intel: pick the matching download.
 - Nothing else: the app carries its own Python and the room source.
 
 ## Open it
